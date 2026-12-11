@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tactical Chess Puzzles</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.css"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top-bar">
+      <div>
+        <h1>Tactical Chess Puzzles</h1>
+        <p id="turn-indicator" class="subtitle">Loading puzzle...</p>
+      </div>
+      <div class="stats">
+        <div class="stat-box">
+          <span class="stat-label">Rating</span>
+          <strong id="player-rating">1200</strong>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Streak</span>
+          <strong id="streak-count">0</strong>
+        </div>
+      </div>
+    </header>
+
+    <section class="board-section">
+      <div id="board" class="board"></div>
+    </section>
+
+    <section class="controls">
+      <div id="status-banner" class="status-banner neutral">
+        Find the best move for the side to move.
+      </div>
+      <div id="puzzle-meta" class="meta"></div>
+      <div class="button-row">
+        <button id="hint-btn" type="button" class="btn secondary">Hint</button>
+        <button id="reset-btn" type="button" class="btn secondary">Retry</button>
+        <button id="next-btn" type="button" class="btn primary">Next Puzzle</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+  <script src="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
